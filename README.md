@@ -1,34 +1,58 @@
-# Scientific Calculator (Web) — PWA-ready
+# 🔢 Scientific Calculator (Web Project | PWA | Dark & Light Theme)
 
-A responsive **Scientific Calculator** built with **HTML, CSS & JavaScript**.
-Supports basic arithmetic, scientific functions, parentheses, power, sqrt, inverse, sin/cos/tan, log, π, e and a Light/Dark theme.
+This project is an advanced scientific calculator built using **HTML, CSS, and JavaScript**.  
+It supports **Dark & Light Mode**, **keyboard input**, and works like **Google Scientific Calculator**.
 
-![App Screenshot](/mnt/data/Screenshot 2025-11-23 085229.png)
-<img width="1917" height="1141" alt="Screenshot 2025-11-23 090357" src="https://github.com/user-attachments/assets/a88dd17f-c37a-4799-9b0c-962ee671430c" />
+---
 
-## Live Demo
-(Deploy with GitHub Pages — URL will be: `https://<arbajhussain199>.github.io/<Calculator>/`)
+### 🚀 Features
+✔ Basic Calculations  
+✔ Scientific Functions (sin, cos, tan, log, ln, n!, sqrt, power etc.)  
+✔ Dark & Light Mode  
+✔ PWA Supported (Installable like Mobile App)  
+✔ Responsive UI for Mobile & Desktop  
+✔ Faster Calculation Execution  
+✔ Error Handling + Clear + Delete Function  
 
-## Features
-- Basic operations: + − × ÷, %
-- Advanced: parentheses, xʸ, x², √, 1/x
-- Scientific: sin, cos, tan, log, ln, π, e
-- Light/Dark theme with `localStorage` persistence
-- PWA manifest & service worker (offline caching)
-- Mobile-friendly layout
+---
 
-## Tech Stack
-- HTML, CSS (modern layout), JavaScript (vanilla)
-- PWA friendly (manifest.json + service-worker.js)
+### 📂 Tech Stack
+- HTML
+- CSS
+- JavaScript
+- PWA Support (manifest + service worker)
 
-## How to Run Locally
-1. Clone repo:
-```bash
-git clone https://arbajhussain9631/Calculator.git
-cd your-Calculator
-# Option A: Python 
-python -m http.server 8080
+---
 
-# Option B: Node (http-server)
-npx http-server . -p 8080
+### 🌐 Live Demo
+👉 **Live demo deployment is in progress. Recruiters can run it locally easily using the steps below.**
 
+---
+
+### 🛠 Run Locally
+1. Download the repository  
+2. Open the folder in VS Code  
+3. Right click on `index.html` → **Open with Live Server**  
+   OR  
+   Run in terminal:
+4. Browser me open kare:
+
+---
+
+### 📸 Screenshots
+<img width="1917" height="1141" alt="Screenshot 2025-11-23 090357" src="https://github.com/user-attachments/assets/3609ba6a-7260-4b0d-999a-a0d16ac1401c" />
+
+
+---
+
+### 📜 License
+This project is licensed under **MIT License** – free to use and modify.
+
+---
+
+### 📧 Contact
+👤 *Arbaj Hussain*  
+📩 *arbajhussain199@gmail.com*  
+💼 LinkedIn: *https://www.linkedin.com/in/arbaj-hussain-09902633a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BVX7mPHSTQqSNBK3lsoDd5w%3D%3D*
+
+---
