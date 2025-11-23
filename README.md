@@ -7,7 +7,7 @@ Supports basic arithmetic, scientific functions, parentheses, power, sqrt, inver
 <img width="1917" height="1141" alt="Screenshot 2025-11-23 090357" src="https://github.com/user-attachments/assets/a88dd17f-c37a-4799-9b0c-962ee671430c" />
 
 ## Live Demo
-(Deploy with GitHub Pages — URL will be: `https://<your-username>.github.io/<repo-name>/`)
+(Deploy with GitHub Pages — URL will be: `https://<arbajhussain199>.github.io/<Calculator>/`)
 
 ## Features
 - Basic operations: + − × ÷, %
