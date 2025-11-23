@@ -24,5 +24,11 @@ Supports basic arithmetic, scientific functions, parentheses, power, sqrt, inver
 ## How to Run Locally
 1. Clone repo:
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://arbajhussain9631/Calculator.git
+cd your-Calculator
+# Option A: Python 
+python -m http.server 8080
+
+# Option B: Node (http-server)
+npx http-server . -p 8080
+
